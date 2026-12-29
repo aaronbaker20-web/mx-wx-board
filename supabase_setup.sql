@@ -48,11 +48,11 @@ create or replace function public.mx_check_passcode(p_passcode text)
 returns boolean
 language sql
 security definer
-set search_path = public, extensions
+set search_path = ''
 as $$
   select exists (
     select 1 from public.mx_private_config
-    where id = 1 and passcode_hash = extensions.crypt(coalesce(p_passcode, ''), passcode_hash)
+    where id = 1 and length(coalesce(p_passcode, '')) between 1 and 72 and passcode_hash = extensions.crypt(coalesce(p_passcode, ''), passcode_hash)
   );
 $$;
 revoke all on function public.mx_check_passcode(text) from public, anon, authenticated;
@@ -63,7 +63,7 @@ returns table (hours_item text, hours_value numeric, days_item text, days_value 
                updated_by text, updated_at timestamptz)
 language plpgsql
 security definer
-set search_path = public, extensions
+set search_path = ''
 as $$
 begin
   if not public.mx_check_passcode(p_passcode) then
@@ -88,7 +88,7 @@ returns table (hours_item text, hours_value numeric, days_item text, days_value 
                updated_by text, updated_at timestamptz)
 language plpgsql
 security definer
-set search_path = public, extensions
+set search_path = ''
 as $$
 begin
   if not public.mx_check_passcode(p_passcode) then
@@ -108,7 +108,7 @@ begin
 end;
 $$;
 
-revoke all on function public.get_mx(text) from public;
-revoke all on function public.set_mx(text, text, numeric, text, numeric, text) from public;
-grant execute on function public.get_mx(text) to anon, authenticated;
-grant execute on function public.set_mx(text, text, numeric, text, numeric, text) to anon, authenticated;
+revoke all on function public.get_mx(text) from public, anon, authenticated;
+revoke all on function public.set_mx(text, text, numeric, text, numeric, text) from public, anon, authenticated;
+grant execute on function public.get_mx(text) to anon;
+grant execute on function public.set_mx(text, text, numeric, text, numeric, text) to anon;

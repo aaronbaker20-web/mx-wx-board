@@ -19,6 +19,17 @@ Unofficial supplemental aid, not an official weather briefing.
 The anon key cannot read or write MX data directly (RLS, no policies, privileges revoked);
 only `get_mx(passcode)` and `set_mx(passcode, ...)` can, and they check the passcode.
 
+### Changing the crew passcode
+In the Supabase SQL Editor, run the following, replacing `NEW_PASSCODE` with the new crew passcode.
+Only the hash is stored. Do not commit the actual passcode to this repository.
+
+```sql
+update public.mx_private_config
+set passcode_hash = extensions.crypt('NEW_PASSCODE', extensions.gen_salt('bf')),
+    updated_at = now()
+where id = 1;
+```
+
 ## weather.json schema
 ```json
 {
