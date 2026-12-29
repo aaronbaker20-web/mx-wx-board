@@ -27,7 +27,7 @@
         {
           "marker": "🟢",
           "mine": false,
-          "text": "Winds light, gusts ≤14 kt — no 35 kt concern"
+          "text": "Winds light, gusts ≤14 kt"
         }
       ],
       "call": "Go overnight while it stays clear and dry; recheck spreads after midnight, since any mist at these temps is a no-go."
@@ -97,7 +97,7 @@
         {
           "marker": "🟢",
           "mine": false,
-          "text": "Winds light, ≤8 kt — no 35 kt concern"
+          "text": "Winds light, ≤8 kt"
         }
       ],
       "call": "No-go for KC tonight — low cloud, drizzle and later mist/fog all at or below +3°C."
