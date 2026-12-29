@@ -1,136 +1,106 @@
 {
-  "issued": "2026-12-28T19:05:00-06:00",
+  "issued": "2026-12-29T06:24:02-06:00",
   "window_hours": 12,
   "locations": [
     {
       "id": "wichita",
       "name": "Wichita",
       "where": "KICT · base",
-      "valid": "Mon 7:05 PM → Tue 7:05 AM CST",
-      "obs": "KICT 6:53 PM: CLR, 10SM, wind 260/06, +2/−3°C",
+      "valid": "Tue 6:24 AM → Tue 6:24 PM CST",
+      "obs": "KICT 1153Z 340/03 10SM SKC -2/-5; area 10SM SKC, light/calm winds, spreads 2–3°C",
       "concerns": [
         {
-          "marker": "🟢",
-          "mine": false,
-          "text": "Clear, 10SM, light W/NW wind at KICT and all stations within 60 nm — now"
+          "marker": "🟡",
+          "mine": true,
+          "text": "Patchy shallow radiation fog/mist possible until ~8:30 AM CST, mainly south toward Blackwell/Ponca City (KBKN spread 1.0°C, KPNC 1.6°C and closing) and El Dorado (KEQA 2.0°C) — temps below freezing, so any mist/fog that forms is a +3°C-rule NO-GO. TAFs don't carry it."
         },
         {
           "marker": "🟡",
           "mine": true,
-          "text": "Surface temps already +1 to +3°C and spreads closing (KICT 5°C, Wellington 3°C); HRRR spread near 2°C after about 1 AM — any mist or fog would trip the +3°C rule — Wichita area — about 1–7 AM"
-        },
-        {
-          "marker": "🟢",
-          "mine": true,
-          "text": "Models keep low cloud near 0% and visibility good overnight; TAFs SKC — fog risk low, but watch spreads after midnight"
+          "text": "Low-level wind shear after sunset (~5:20 PM CST on): south surface wind 5–8 kt under 925 mb winds 26–30 kt with a surface inversion (HRRR/GFS) — not in the KICT TAF."
         },
         {
           "marker": "🟢",
           "mine": false,
-          "text": "Winds light, gusts ≤14 kt"
+          "text": "Otherwise VFR: KICT TAF SKC, S 8 kt after noon, high cirrus only. Air aloft very dry (RH ~25%); no cloud expected at operating altitudes."
         }
       ],
-      "call": "Go overnight while it stays clear and dry; recheck spreads after midnight, since any mist at these temps is a no-go."
+      "call": "VFR. Watch for shallow fog patches south of base until ~8:30 AM; possible LLWS this evening."
     },
     {
       "id": "oklahoma_city",
       "name": "Oklahoma City",
       "where": "KOKC / KPWA",
-      "valid": "Mon 7:05 PM → Tue 7:05 AM CST",
-      "obs": "KOKC 6:52 PM: CLR, 10SM, wind 330/07, +4/−2°C · KPWA 6:53 PM: CLR, 10SM, 320/06, +7/−3°C",
+      "valid": "Tue 6:24 AM → Tue 6:24 PM CST",
+      "obs": "KOKC 1152Z calm 10SM -2/-6; area 10SM, light winds, spreads 1–4°C",
       "concerns": [
-        {
-          "marker": "🟢",
-          "mine": false,
-          "text": "Clear, 10SM, NW 5–9 kt across the OKC area — now"
-        },
-        {
-          "marker": "🟢",
-          "mine": false,
-          "text": "TAFs SKC/FEW250 through the night — OKC — through 7 AM"
-        },
-        {
-          "marker": "🟢",
-          "mine": true,
-          "text": "Spreads 6–10°C, models dry with low cloud near 0% — fog unlikely — overnight"
-        },
         {
           "marker": "🟡",
           "mine": true,
-          "text": "Temps fall to about 0°C by 3–5 AM, so any unexpected mist or low cloud then would be a +3°C-rule issue — OKC — 3–7 AM"
+          "text": "Patchy radiation fog/mist possible until ~8:30 AM CST at Guthrie (KGOK spread 1.7°C), Stillwater (KSWO 1.7°C), Pauls Valley (KPVJ 1.1°C) and Ada (KADH -1/-1) — all closing, sub-freezing temps, so any mist is a +3°C-rule NO-GO. Not in TAFs."
+        },
+        {
+          "marker": "🟢",
+          "mine": false,
+          "text": "KOKC/KPWA area VFR: TAFs P6SM SCT–BKN250, S 8 kt after 9 AM. Models dry with no low cloud; winds stay under ~15 kt."
         }
       ],
-      "call": "Go — clear and dry overnight; only watch for unexpected mist late as temps drop below freezing."
+      "call": "VFR. Brief patchy fog risk on the outskirts until ~8:30 AM, then clear."
     },
     {
       "id": "kansas_city",
       "name": "Kansas City",
-      "where": "KMCI / KMKC / KOJC",
-      "valid": "Mon 7:05 PM → Tue 7:05 AM CST",
-      "obs": "KMKC 6:54 PM: OVC034, 10SM, 300/05, +4/+2°C · KMCI 6:53 PM: −RA, FEW007 OVC013, 9SM, +3/+2°C",
+      "where": "KMKC / KOJC",
+      "valid": "Tue 6:24 AM → Tue 6:24 PM CST",
+      "obs": "KMKC 1154Z 250/05 1/4SM FG VV002 0/0; KMCI 1/4SM FZFG VV001 -1/-1; widespread 1/4SM FZFG across the metro and NE Kansas",
       "concerns": [
         {
           "marker": "🔴",
           "mine": false,
-          "text": "+3°C rule: low overcast/drizzle at +2 to +3°C now — KMCI −RA OVC013, KIXD OVC021, Lawrence/Ottawa OVC032, drizzle at Cameron/Warrensburg — now"
+          "text": "Dense freezing fog NOW — 1/4SM, VV/OVC 100–200 ft, temps -3 to 0°C at KMKC, KMCI, Olathe (KIXD, near KOJC), Lee's Summit, Lawrence, Topeka, Ottawa, Harrisonville, St. Joseph, Cameron; G-AIRMET Sierra IFR over the area. Below mins and a +3°C-rule NO-GO."
+        },
+        {
+          "marker": "🔴",
+          "mine": false,
+          "text": "TAFs keep it going: KMKC 1/4SM FZFG to 10 AM, then 1SM BR OVC003 to 1 PM, SCT009 to 5 PM; KMCI FZFG to noon; KTOP improves ~noon. Even the SCT009 afternoon cloud sits in ≤+3°C air (freezing level near the surface), so it's still a NO-GO."
         },
         {
           "marker": "🔴",
           "mine": true,
-          "text": "+3°C rule: KMKC OVC034 at +4°C surface, but cloud-level temps ≤+3°C — KC — now through about 3 AM"
-        },
-        {
-          "marker": "🔴",
-          "mine": false,
-          "text": "Below night minimums: KMCI ceiling 1,300 ft — now"
-        },
-        {
-          "marker": "🔴",
-          "mine": false,
-          "text": "Mist/fog with temps ≤+3°C, vis 2–4SM: KMCI, KMKC, KIXD TAFs BR from 2–3 AM; Topeka 3SM BR from 10 PM then ¼SM FZFG from 1 AM; St Joseph ¼SM FG from 5 AM — KC/Topeka — 10 PM–7 AM"
+          "text": "I'm more pessimistic than the TAFs: HRRR holds 100% low cloud until ~4 PM CST with sfc 0°C and 0°C spread. Plan on KC and the Lawrence/Topeka/Ottawa corridor being out most of the day. Fog likely re-forms after sunset (~5:30 PM CST on; light winds, HRRR spread ~1°C)."
         },
         {
           "marker": "🟡",
           "mine": false,
-          "text": "G-AIRMET Zulu icing 5,000–14,000 ft and G-AIRMET Sierra IFR about 3 nm away — KC area — tonight"
-        },
-        {
-          "marker": "🟢",
-          "mine": false,
-          "text": "Winds light, ≤8 kt"
+          "text": "PIREP feed unavailable this run — check for tops reports manually."
         }
       ],
-      "call": "No-go for KC tonight — low cloud, drizzle and later mist/fog all at or below +3°C."
+      "call": "NO-GO for KC and NE Kansas (Topeka/Lawrence/Ottawa) this morning, and likely into the afternoon. Re-check before accepting; fog likely returns this evening."
     },
     {
       "id": "western_central_kansas",
-      "name": "Western/Central Kansas",
-      "where": "Great Bend / Hays",
-      "valid": "Mon 7:05 PM → Tue 7:05 AM CST",
-      "obs": "KGBD 6:56 PM: CLR, 10SM, wind 260/05, −1/−3°C · KHYS 6:56 PM: CLR, 10SM, 310/06, +2/−7°C",
+      "name": "Western / Central Kansas",
+      "where": "Great Bend · Hays · Salina",
+      "valid": "Tue 6:24 AM → Tue 6:24 PM CST",
+      "obs": "KGBD 1156Z 210/03 10SM -5/-7; area 10SM SKC, calm to light winds, spreads 1–3°C",
       "concerns": [
         {
-          "marker": "🟢",
-          "mine": false,
-          "text": "Clear, 10SM, light NW wind at Great Bend, Hays, Russell and nearby stations — now"
-        },
-        {
-          "marker": "🟢",
-          "mine": false,
-          "text": "TAFs SKC overnight; Hays S wind 15G25 kt after noon Tue — through 7 AM"
+          "marker": "🟡",
+          "mine": true,
+          "text": "Patchy radiation fog/mist possible until ~9 AM CST at Ellsworth (K9K7 spread 1.0°C), Hays (KHYS 1.7°C, closing, calm) and Salina (KSLN 2.3°C, closing fast) — temps -4 to -8°C, so any mist is a +3°C-rule NO-GO. Not in TAFs."
         },
         {
           "marker": "🟡",
           "mine": true,
-          "text": "Temps below +3°C (KGBD −1°C) and Great Bend spread down to 2.7°C; HRRR RH rising to about 75–80% after 5 AM — any frost fog would be a +3°C-rule issue — Great Bend — about 5–8 AM"
+          "text": "South winds pick up this afternoon: TAFs 13–14 kt, but GFS shows gusts building to 25–30 kt late afternoon into the evening around Great Bend — I'm windier than the TAF. LLWS likely after sunset with 925 mb winds ~30–33 kt."
         },
         {
           "marker": "🟢",
-          "mine": true,
-          "text": "Models keep low cloud ≤8% and visibility good; Hays spread 8°C — fog unlikely"
+          "mine": false,
+          "text": "Otherwise VFR: SKC–SCT250 (KHYS BKN–OVC200, high cloud only); dry air aloft."
         }
       ],
-      "call": "Go overnight while clear; watch Great Bend spreads toward morning."
+      "call": "VFR. Fog patches possible near Hays/Ellsworth/Salina until ~9 AM; gusty south winds and evening LLWS."
     }
   ]
 }
