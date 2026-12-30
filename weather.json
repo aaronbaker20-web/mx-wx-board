@@ -1,116 +1,126 @@
 {
-  "issued": "2026-12-29T18:25:00-06:00",
+  "issued": "2026-12-30T06:25:00-06:00",
   "window_hours": 12,
   "locations": [
     {
       "id": "wichita",
       "name": "Wichita",
       "where": "KICT · base",
-      "valid": "Tue 6:25 PM → Wed 6:25 AM CST",
-      "obs": "KICT 2353Z VFR 10SM 160/06 BKN250 +4/-2; area VFR, temps falling fast (spreads 6–10°C)",
+      "valid": "Wed 6:30 AM → Wed 6:30 PM CST",
+      "obs": "KICT 0553 CST VFR 10SM SCT200 SCT250, 160/09, +1/-3 (spread 4°C steady). Area all 10SM, no low cloud.",
       "concerns": [
         {
           "marker": "🟡",
           "mine": false,
-          "text": "LLWS — TAF WS014/21045KT at KHUT, HRRR 925 mb winds 30–38 kt SSW over KICT — after midnight through 6 AM CST; expect a bumpy climb-out/descent below ~2,500 ft"
+          "text": "LLWS — strong low-level jet 210° at 45 kt near 1,400 ft AGL (KHUT TAF, G-AIRMET Tango just NW) — Wichita/Hutchinson area — now to ~9 AM CST; HRRR 925 mb winds 35–39 kt over KICT too"
         },
         {
           "marker": "🟡",
-          "mine": true,
-          "text": "Mid-level cloud — HRRR shows a mid deck moving in ~1–6 AM CST with 800 mb (~6,500 ft) near +1 to +3°C; low cloud stays 0%, so likely above ops altitudes, but watch for any lowering bases"
-        },
-        {
-          "marker": "🟡",
-          "mine": true,
-          "text": "Gusts — GFS has surface gusts near 30 kt by 4–6 AM CST (HRRR only ~15–18 kt); TAF brings 19015G25KT at 9 AM CST"
+          "mine": false,
+          "text": "Gusty south surface winds — KICT TAF 180/20G27 — from 11:30 AM to ~6 PM CST; HRRR/GFS gusts 26–30 kt peaking 9–11 AM CST"
         },
         {
           "marker": "🟢",
           "mine": true,
-          "text": "Fog/low ceilings — dry air (Td -2 to -3°C), HRRR min spread ~3°C at 2 AM CST with steady mixing winds; no fog expected"
+          "text": "No fog/low-cloud risk — spreads 4–6°C and opening with steady S winds, dry low levels; models keep low cloud near 0% all window"
+        },
+        {
+          "marker": "🟢",
+          "mine": false,
+          "text": "Clouds only high (200+), freezing level ~7,100 ft rising to ~10,000 ft — +3°C rule not in play"
         }
       ],
-      "call": "VFR all night. Turbulence and LLWS below ~2,500 ft after midnight; no icing concern."
+      "call": "VFR all window. Main items are low-level wind shear this morning and gusty south winds midday into the afternoon."
     },
     {
       "id": "oklahoma_city",
       "name": "Oklahoma City",
-      "where": "KOKC / KPWA",
-      "valid": "Tue 6:25 PM → Wed 6:25 AM CST",
-      "obs": "KOKC 2352Z VFR 10SM 180/07 OVC240 +7/-3; KPWA +8/-4; area VFR, spreads 9–13°C",
+      "where": "KPWA / KOKC / KTIK",
+      "valid": "Wed 6:30 AM → Wed 6:30 PM CST",
+      "obs": "KOKC 0552 CST VFR 10SM FEW100 OVC130, 170/07, +2/-3; KPWA 10SM FEW110 +5/-4; KTIK BKN120.",
       "concerns": [
+        {
+          "marker": "🔴",
+          "mine": false,
+          "text": "+3°C rule — BKN043 (~5,300 ft MSL) observed with surface +2°C — KPVJ Pauls Valley (48 nm S of OKC) — 6:15 AM CST; cloud at operating altitude in near-freezing air. Avoid that deck south of the metro this morning"
+        },
         {
           "marker": "🟡",
           "mine": true,
-          "text": "Low cloud — HRRR brings low cloud ≥50% to the metro around 7 AM CST (just past this window); TAFs show only SCT100. Temps there +4 to +7°C, so not a +3°C issue, but check ceilings for a dawn launch"
+          "text": "Cloud near the top of ops altitude — KTIK TAF SCT044 (~5,700 ft MSL) with 850 mb temps only ~+3°C (GFS) — Tinker/OKC metro — 9 AM to 6:30 PM CST. If a deck forms at or below 6,500 ft, treat it as +3°C rule; stay well below it"
         },
         {
           "marker": "🟡",
           "mine": false,
-          "text": "Winds — TAF S 17–18G26KT from 10 AM CST; 925 mb winds 30–33 kt by early morning"
+          "text": "Gusty south winds — KOKC/KOUN TAF 180/17G26 — 10 AM to 6 PM CST"
+        },
+        {
+          "marker": "🟡",
+          "mine": true,
+          "text": "Patchy mist possible on rural low spots NE/SE of the metro at dawn — KCUH calm, spread 1.9°C and closing; KADH spread 2°C — until ~8 AM CST. Low odds of reaching the OKC airports (spreads 5–9°C)"
         },
         {
           "marker": "🟢",
           "mine": false,
-          "text": "No AIRMETs/SIGMETs or PIREPs; dry air rules out fog overnight"
+          "text": "Mid/high deck at 10,000–15,000 ft over the metro is above ops altitude; freezing level ~8,200 ft"
         }
       ],
-      "call": "VFR through the night; watch for a low stratus deck arriving around sunrise."
+      "call": "VFR at the metro. Watch for any lower deck near 4,000–5,500 ft AGL south and east (+3°C rule), plus gusty S winds this afternoon. HRRR was unavailable for this point, so this read uses GFS only."
     },
     {
       "id": "kansas_city",
       "name": "Kansas City",
-      "where": "KMKC / KOJC / KMCI",
-      "valid": "Tue 6:25 PM → Wed 6:25 AM CST",
-      "obs": "KMCI 5SM BR +1/+1; KIXD 3/4SM BR VV002; KLXT 1/2SM FG VV002; KLRY 1/4SM FG OVC002; KMKC 8SM +3/+1 spread closing",
+      "where": "KMCI / KMKC / KOJC",
+      "valid": "Wed 6:30 AM → Wed 6:30 PM CST",
+      "obs": "KMKC 0554 CST 8SM, -1/-2; KMCI 7SM OVC250 -1/-1; KGPH 1SM BR OVC002 0/0; KLWC 6SM BR -2/-2; KSTJ 4SM BR OVC004. G-AIRMET Sierra IFR over the area.",
       "concerns": [
         {
           "marker": "🔴",
           "mine": false,
-          "text": "PROHIBITED: fog/mist with temps +0 to +2°C observed across the metro (KMCI, KIXD/Olathe, KLXT, KLWC, KLRY, KSTJ) — now through the night"
-        },
-        {
-          "marker": "🔴",
-          "mine": false,
-          "text": "Below mins: G-AIRMET SIERRA IFR (CIG <1,000 ft / VIS <3 SM in BR/FG) over the area; obs show VV001–002 and 1/4–3/4 SM fog"
+          "text": "+3°C rule + below mins — mist/fog with sub-freezing temps: KGPH 1SM BR OVC002 (20 nm NE), KEZZ 1SM OVC003, KSTJ 4SM BR OVC004, KLWC BR, KSZL TAF FG OVC002 — ring around the KC metro — now to ~9 AM CST (KSZL to ~8 AM)"
         },
         {
           "marker": "🔴",
           "mine": true,
-          "text": "Freezing fog likely — HRRR spread ~0°C all night and surface falling to -1°C by dawn with freezing level near the ground; KMKC (+3/+1) likely to go down too"
+          "text": "Disagree with KMKC/KMCI TAFs (no BR) — spreads 0–1°C at KMCI/KMKC/KLXT with BR earlier this morning and mist upwind at Lawrence drifting NE — patchy BR/low stratus can redevelop over the metro until ~9 AM CST. Any mist here is a +3°C-rule no-go (temps -2 to 0°C)"
         },
         {
           "marker": "🟡",
           "mine": true,
-          "text": "I disagree with the KC TAFs: they're 12 hours old (issued 5:24 AM CST) and call VFR SCT250 tonight — the obs say otherwise; don't trust them"
+          "text": "Freezing level is at/near the surface this morning (HRRR ~500 ft; 800 mb -1°C) — whole KC area — through midday. Any cloud at ops altitude is a no-go until temps aloft climb this afternoon"
+        },
+        {
+          "marker": "🟢",
+          "mine": true,
+          "text": "Improving trend after sunrise — spreads opening, S winds 10–15 kt after ~11 AM; afternoon expected clear VFR (TAF FEW250 after 11 AM CST)"
         }
       ],
-      "call": "NO-GO for KC tonight: widespread fog at or below +3°C, IFR, likely freezing fog by dawn."
+      "call": "No-go area for mist/low cloud this morning (+3°C rule) until ~9–10 AM CST; I'd trust the trend over the clean TAFs. Afternoon should be VFR."
     },
     {
       "id": "western_central_kansas",
       "name": "Western/Central Kansas",
       "where": "KGBD / KHYS / KRSL / KSLN",
-      "valid": "Tue 6:25 PM → Wed 6:25 AM CST",
-      "obs": "KGBD 2356Z VFR 10SM 140/11 +4/-1; KHYS +3/-3; KRSL 160/13; all area stations VFR clear",
+      "valid": "Wed 6:30 AM → Wed 6:30 PM CST",
+      "obs": "KGBD 0556 CST 10SM clear 160/16 +2/-3; KHYS 10SM 170/12 +2/-3; KRSL 160/13; KSLN 160/09 — all clear skies, spreads 4–5°C.",
       "concerns": [
         {
           "marker": "🟡",
           "mine": false,
-          "text": "LLWS — TAF WS014/21050KT at KGBD (11 PM–6 AM CST), WS014/21045KT at KRSL, KSLN, KHUT, and WS020/22040KT at KHYS from 8 PM CST"
+          "text": "LLWS — 210° at 45–50 kt near 1,400 ft AGL (KGBD 50 kt, KRSL/KSLN/KHUT 45 kt TAFs; G-AIRMET Tango) — Great Bend/Russell/Salina — now to ~8 AM CST (KSLN to 10 AM)"
         },
         {
           "marker": "🟡",
-          "mine": true,
-          "text": "Gusts/turbulence — GFS has surface gusts ~36 kt around 1 AM CST near Great Bend (HRRR ~21 kt); 850 mb winds 38–40 kt SW; TAF KGBD 18012G20KT from 11 PM CST. Expect mechanical turbulence low"
+          "mine": false,
+          "text": "Gusty south winds — KSLN TAF 170/17G25 from 10 AM CST; KGBD/KRSL steady 15 kt; models gust 28–30 kt 9–10 AM CST across the area"
         },
         {
           "marker": "🟢",
           "mine": true,
-          "text": "Fog/ceilings — dry (Td -1 to -3°C), spreads 5–7°C with wind; HRRR/GFS low cloud stays 0%; freezing level ~8,000–9,500 ft"
+          "text": "No fog/low-cloud risk — dry air, spreads 4–5°C with 12–16 kt winds; low cloud ~0% in models; freezing level ~8,700 ft"
         }
       ],
-      "call": "VFR but rough: widespread LLWS and gusty SW flow overnight."
+      "call": "VFR and dry. Bumpy with low-level wind shear early and gusty south winds through midday."
     }
   ]
 }
