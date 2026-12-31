@@ -1,106 +1,111 @@
 {
-  "issued": "2026-12-30T18:20:00-06:00",
+  "issued": "2026-12-31T06:22:11-06:00",
   "window_hours": 12,
   "locations": [
     {
       "id": "wichita",
       "name": "Wichita",
       "where": "KICT · base",
-      "valid": "Wed 6:20 PM → Thu 6:20 AM CST",
-      "obs": "KICT 2353Z VFR 10SM FEW250, 180/10, +9/-1; area winds eased after sunset (were G24-27)",
+      "valid": "Thu 6:22 AM → Thu 6:22 PM CST",
+      "obs": "KICT 1153Z 160/06 10SM BKN250 +1/-2; area 10SM, sfc 0 to +4°C, spreads 2–4°C closing overnight; freezing level ~10,000 ft",
       "concerns": [
         {
           "marker": "🟡",
           "mine": true,
-          "text": "Low-level wind shear — KICT and south-central KS — ~8 PM–6 AM CST. Low-level jet 35–38 kt from SSW at ~2,500 ft MSL over 6–8 kt surface winds. KICT TAF doesn't carry WS (KPNC TAF does, 40 kt at 2,000 ft from midnight); I'd expect it here too. Bumpy climb/descent."
+          "text": "LLWS / bumpy low levels — HRRR ~30 kt S at 2,500 ft over 5–9 kt surface; G-AIRMET Tango LLWS ~40 nm away — KICT area — now to ~10 AM CST"
         },
         {
-          "marker": "🟢",
+          "marker": "🟡",
           "mine": false,
-          "text": "VFR — Wichita area — all night. TAF and AIRMETs: nothing below minimums. Freezing level ~9,500–10,500 ft and no cloud in the operating layer, so no +3°C moisture issue."
+          "text": "Gusty S winds ~15–20 kt — Wichita area — ~9 AM to 2 PM CST"
         },
         {
           "marker": "🟢",
           "mine": true,
-          "text": "Fog/low cloud — Wichita area — toward dawn. Temp/dewpoint spread shrinks to ~2–4°C by 6–8 AM, but the air is dry (Td ~-2°C) and the jet keeps it mixed. Low risk; watch for frost on aircraft."
+          "text": "No fog/mist expected this shift: winds stay 5–9 kt, spreads open after sunrise (7:46 AM). Surface is near +1–2°C early, so any mist that did form would fall under the +3°C rule — Wichita area — till ~9 AM CST"
+        },
+        {
+          "marker": "🟡",
+          "mine": false,
+          "text": "Heads-up for the next shift: TAF brings calm winds and 1/4SM FG OVC002 at KICT/KHUT from ~2–3 AM Fri; HRRR spreads closing to ~2°C by 8 PM — after this window"
         }
       ],
-      "call": "VFR all night; expect mechanical turbulence/LLWS on climbout and approach."
+      "call": "VFR all shift. Expect low-level wind shear this morning; watch for fog late tonight, after this window."
     },
     {
       "id": "oklahoma_city",
       "name": "Oklahoma City",
-      "where": "KOKC · KPWA fuel",
-      "valid": "Wed 6:20 PM → Thu 6:20 AM CST",
-      "obs": "OKC area 2355Z VFR 10SM clear to FEW250, 150–170/07–12, +10–12/-1",
+      "where": "KOKC / KPWA",
+      "valid": "Thu 6:22 AM → Thu 6:22 PM CST",
+      "obs": "KOKC 1152Z 160/12 10SM FEW250 +4/+1; KPWA 170/16; KRCE 170/14G22; area 10SM, +4 to +7°C; freezing level ~12,000 ft",
       "concerns": [
         {
           "marker": "🟡",
-          "mine": true,
-          "text": "Strong low-level jet / LLWS — central OK — ~9 PM–6 AM CST. 925 hPa winds 42–45 kt around 1–3 AM over light surface winds. OKC TAFs show no WS; I disagree. Expect turbulence below ~4,000 ft."
+          "mine": false,
+          "text": "Strong S winds — TAF 160/15G23 (Tinker 15G25); GFS/HRRR gusts 28–32 kt possible — OKC metro — now to ~5 PM CST, easing after 5 PM"
         },
         {
           "marker": "🟡",
           "mine": true,
-          "text": "Gusts — OKC metro — overnight. GFS mixes gusts into the 30s around 1 AM. HRRR says ~24 kt, and obs gusts stopped after sunset, so the TAF's 15012KT probably holds. Worth a quick check before landing."
+          "text": "LLWS / turbulence — HRRR ~40 kt S at 2,500 ft this morning, 850 mb wind ~33 kt from 215° near noon; G-AIRMET Tango LLWS ~40 nm away — OKC area — now to ~11 AM CST"
         },
         {
           "marker": "🟢",
-          "mine": false,
-          "text": "VFR — OKC area — all night. TAF SCT044 at KTIK early; freezing level ~10,000–12,500 ft, so no icing in the operating layer. No AIRMETs or SIGMETs."
+          "mine": true,
+          "text": "Moisture is fine: temps +4–7°C and rising, well above +3°C; no low clouds. The IFR mist/fog AIRMET is ~85 nm away. Ada (KADH, 58 nm SE) has a 1°C spread but 16G20 kt winds, so not a fog setup — area — all shift"
         }
       ],
-      "call": "VFR; the main factor is a strong low-level jet (rough ride, LLWS) overnight."
+      "call": "VFR. Windy and rough down low; plan on gusts in the mid-20s to low 30s kt and LLWS this morning."
     },
     {
       "id": "kansas_city",
       "name": "Kansas City",
-      "where": "KMKC night · KOJC day",
-      "valid": "Wed 6:20 PM → Thu 6:20 AM CST",
-      "obs": "KC area ~0000Z VFR 10SM clear (FEW150 at one site), 130–160/04–09, +6–9/-2–-3",
+      "where": "KMCI / KMKC / KOJC",
+      "valid": "Thu 6:22 AM → Thu 6:22 PM CST",
+      "obs": "KMKC 1154Z 180/08 10SM CLR +4/-2; KLXT 170/12G21; KLRY/KRCM/KOWI +1–2°C with 2°C spreads; freezing level ~8,300 ft",
       "concerns": [
         {
           "marker": "🟡",
-          "mine": false,
-          "text": "Low-level wind shear — Topeka and west of KC — midnight–6 AM CST. KTOP TAF WS020/21040KT. The jet (925 hPa ~38 kt) reaches the KC metro as well, though KMKC/KMCI TAFs leave WS out."
-        },
-        {
-          "marker": "🟢",
           "mine": true,
-          "text": "Freezing level comes down — KC area — late night. Surface temps near or just below 0°C by dawn (G-AIRMET freezing level over the area). Sky is clear and dry, so no moisture to make it a +3°C issue. Only matters if cloud shows up."
+          "text": "Patchy shallow mist possible at outlying fields (KLRY, KRCM, KOWI): 2°C spreads, light winds, and surface only +1–2°C. Any BR that forms would be 🔴 under the +3°C rule. Not in any TAF — S & SW of metro — now to ~9 AM CST"
         },
         {
-          "marker": "🟢",
+          "marker": "🟡",
+          "mine": true,
+          "text": "LLWS / gusty — HRRR ~35 kt S at 2,500 ft; surface gusts ~20–25 kt (KLXT already 21) — KC metro — now to ~1 PM CST"
+        },
+        {
+          "marker": "🟡",
           "mine": false,
-          "text": "VFR — KC metro — all night. TAFs show SKC/P6SM; spreads stay ≥4°C, so fog risk is low."
+          "text": "Heads-up for the next shift: TAFs bring BR and IFR ceilings late tonight (KMCI BKN005 from ~3 AM Fri; KSTJ fog from midnight; KTOP fog from ~3 AM) — after this window"
         }
       ],
-      "call": "VFR and clear; LLWS on approach likely toward the Topeka side late."
+      "call": "VFR. Gusty with LLWS this morning; watch for mist at the outlying fields until about 9 AM."
     },
     {
       "id": "western_central_kansas",
       "name": "Western/Central Kansas",
-      "where": "Great Bend · Hays",
-      "valid": "Wed 6:20 PM → Thu 6:20 AM CST",
-      "obs": "KGBD 2356Z VFR 10SM CLR, 170/07, +4/-1; KHYS +3/-3; spreads closing fast after sunset",
+      "where": "Great Bend / Hays",
+      "valid": "Thu 6:22 AM → Thu 6:22 PM CST",
+      "obs": "KGBD 1156Z calm 10SM CLR -2/-2; KHYS -5/-6; KRSL -2/-3; K9K7 -1/-2; spreads 0.5–1.1°C and closing; HRRR freezing level near the surface",
       "concerns": [
         {
-          "marker": "🟡",
+          "marker": "🔴",
           "mine": true,
-          "text": "Shallow fog/frost — Great Bend–Hays low spots — ~4–8 AM CST. Spreads already down to ~5°C at 6 PM, and HRRR has ~2°C by dawn with surface temps near -2°C under an inversion. Dry air keeps the risk low but not zero. TAFs don't mention it."
-        },
-        {
-          "marker": "🟡",
-          "mine": true,
-          "text": "Low-level jet — central KS — ~8 PM–3 AM CST. 925 hPa winds ~26–33 kt over 7–10 kt surface winds; some turbulence on climb and descent."
+          "text": "Freezing fog/mist risk HIGH — subfreezing surface, spreads 0.5–1°C, calm to 5 kt winds, clear skies. Fog often forms right at sunrise. If any BR/FG/FZFG develops, it is PROHIBITED (+3°C rule). I disagree with the TAFs, which show none — KGBD, KHYS, KRSL, Ellsworth — now to ~9:30 AM CST"
         },
         {
           "marker": "🟢",
+          "mine": true,
+          "text": "After ~10 AM the surface warms to +10–12°C and spreads open; the air above 2,500 ft is +6 to +12°C — area — late morning through afternoon"
+        },
+        {
+          "marker": "🟡",
           "mine": false,
-          "text": "VFR — Great Bend/Hays/Salina — all night. TAFs P6SM FEW250/SKC; freezing level aloft ~10,000 ft+ with a sub-freezing surface layer by dawn, but no moisture. No AIRMETs."
+          "text": "Heads-up for the next shift: TAFs show SCT007 at KGBD/KRSL from ~1 AM Fri and 1/4SM FZFG OVC002 at KSLN from ~5 AM Fri — after this window"
         }
       ],
-      "call": "VFR; watch for patchy shallow fog or frost near sunrise."
+      "call": "Check current obs before launching west before ~9:30 AM: freezing fog is likely nearby even though no TAF calls for it. Good VFR after that."
     }
   ]
 }
