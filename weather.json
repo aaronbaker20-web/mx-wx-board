@@ -1,146 +1,141 @@
 {
-  "issued": "2027-01-01T18:25:00-06:00",
+  "issued": "2027-01-02T06:25:00-06:00",
   "window_hours": 12,
   "locations": [
     {
       "id": "wichita",
       "name": "Wichita",
       "where": "KICT · base",
-      "valid": "Fri Jan 1 6:25 PM → Sat Jan 2 6:25 AM CST",
-      "obs": "KICT OVC010 +9/+8°C calm, 10SM · widespread OVC003–014 around ICT (EWK 600, HUT 700, LYO 300 BR) · frz lvl ~13,000 ft",
+      "valid": "Sat 6:25 AM → Sat 6:25 PM CST",
+      "obs": "KICT 0.75SM BR OVC003 +8/+8 (spread 0, closing); dense FG ¼SM OVC001-002 at 3AU, EGT, EQA, WLD, 13K; HUT ½SM FG VV002",
       "concerns": [
         {
           "marker": "🔴",
           "mine": false,
-          "text": "Ceilings below 1,500 ft night mins now — KICT OVC010, Newton 600, Hutchinson 700, Wellington/McPherson 900, Augusta 1,200 — through the night"
+          "text": "Widespread fog/IFR, well below mins: ¼–¾SM, ceilings 100–300 ft across the area (KICT, Augusta, Wellington, El Dorado, Newton, Hutchinson, Winfield) — now through at least 10 AM CST (TAF TEMPO ½SM FG OVC003 until 10 AM; G-AIRMET Sierra IFR over area)"
         },
         {
           "marker": "🔴",
           "mine": false,
-          "text": "TAF lowers KICT to 500 ft / 2 SM BR 11 PM–3 AM, then 200 ft / ½ SM FG 3 AM–6 AM CST; Hutchinson FG ¼–½ SM from 9 PM"
+          "text": "+3°C rule: fog at +3/+4°C at Winfield, Eureka, Blackwell and Ponca City (Augusta +4) — south and east of KICT, now until the sun warms it, likely about 9–10 AM CST. Aloft is warm (+8 to +14°C, freezing level ~12,000 ft), so the issue is at the surface only"
         },
         {
-          "marker": "🔴",
+          "marker": "🟡",
           "mine": true,
-          "text": "Dense fog likely earlier than the KICT TAF shows — spread 1°C now, calm wind, HRRR vis near 0 from ~7 PM, model spread 0°C by 3 AM — expect IFR/LIFR at KICT by 9–10 PM CST"
+          "text": "Slower improvement than the TAF, I think: HRRR holds the low cloud 100% all day with a saturated 925 mb layer (99%) and fog indexes into the afternoon. I'd expect ceilings of 500–1,000 ft into early afternoon around KICT, not the TAF's BKN010 at 10 AM / BKN015 at 2 PM. GFS shows clear now, which is already wrong, so I'm discounting it"
         },
         {
-          "marker": "🟢",
-          "mine": false,
-          "text": "No icing concern — temps +8 to +15°C up through 6,500 ft, freezing level ~13,000 ft all night"
+          "marker": "🟡",
+          "mine": true,
+          "text": "Back to night mins at sunset, 5:24 PM CST: any ceiling left under 1,500 ft will be below mins again after dark"
         },
         {
           "marker": "🟡",
           "mine": false,
-          "text": "G-AIRMET Sierra (IFR CIG/VIS BR FG) over the whole area this evening"
+          "text": "South wind rising: 16013G22KT from 2 PM CST, with the surface pressure falling about 8 mb by evening. Low-level jet 40–50 kt at 850 mb (about 5,000 ft) by 6–8 PM CST over light surface winds → LLWS/turbulence likely in the climb and descent (🔍 from HRRR)"
+        },
+        {
+          "marker": "🟢",
+          "mine": false,
+          "text": "No thunderstorms in this window. TSRA and 30–38 kt gusts arrive after 9 PM–midnight CST (TAF), so watch it at the next board update"
         }
       ],
-      "call": "Below night mins now and getting worse — no-go for most of the night; fog likely to set in earlier than the TAF says."
+      "call": "Not flyable VFR this morning. Fog and +3°C fog to the S/E until about 10 AM CST; ceilings stay marginal into the afternoon, and the 🔍 read is slower than the TAF. Recheck before accepting anything."
     },
     {
       "id": "oklahoma_city",
       "name": "Oklahoma City",
-      "where": "KOKC / KPWA fuel",
-      "valid": "Fri Jan 1 6:25 PM → Sat Jan 2 6:25 AM CST",
-      "obs": "KOKC SCT250 VRB03 10SM +18/+4 · KPWA clear 360/05 +14/+7 · Watonga OVC003 · frz lvl ~13,500 ft",
+      "where": "KPWA fuel · OKC hospitals",
+      "valid": "Sat 6:25 AM → Sat 6:25 PM CST",
+      "obs": "KPWA ½SM FG VV002 +3/+3; HSD, OUN, RCE, GOK, CQB, SWO, CUH ¼SM FG; OKC 4SM BR FEW002 +4/+4; TIK 0.88SM BKN001",
       "concerns": [
         {
-          "marker": "🟢",
+          "marker": "🔴",
           "mine": false,
-          "text": "VFR at OKC and Wiley Post now — clear to high scattered, light winds — through about 9 PM CST"
+          "text": "Dense fog, ¼SM VV002/OVC001, across the metro and out to Stillwater/Cushing — now until about 10 AM CST (KOKC/KOUN TAF ¼SM FG VV002; TEMPO ½SM FG BKN004 10 AM–noon)"
         },
         {
           "marker": "🔴",
           "mine": false,
-          "text": "TAF mist/fog at KOKC — 4 SM BR with TEMPO 500 ft / 1 SM 9 PM–1 AM, then 500 ft / 1 SM, TEMPO 300 ft / ¼ SM FG 1–5 AM CST; Stillwater TEMPO 300 ft / ½ SM FG from 9 PM"
+          "text": "+3°C rule: fog at +2/+3°C at Wiley Post (KPWA, the fuel stop), Yukon, Guthrie, Stillwater and Cushing (El Reno OVC002 at +3) — now until warming, about 9–10 AM CST"
+        },
+        {
+          "marker": "🟡",
+          "mine": false,
+          "text": "Slow lift: 2SM BR BKN007 at 10 AM, then 4SM BR OVC015 at noon CST, still below day mins until about noon. P6SM BKN035 only after 4 PM CST (KOKC TAF)"
         },
         {
           "marker": "🟡",
           "mine": true,
-          "text": "Radiation fog setting up north of OKC — Enid/Woodward area spreads 1°C and falling fast, winds ≤4 kt — mist/fog likely along the Wichita–OKC route (Blackwell, Ponca City, Enid) from mid-evening"
+          "text": "HRRR keeps the low cloud over 50% all day, and the 925 mb air is only +5°C now. I'd lean toward ceilings near 1,000–1,500 ft hanging on through the afternoon, and below night mins again after sunset (5:30 PM CST). I'm less optimistic than the TAF on BKN035"
         },
         {
           "marker": "🟡",
           "mine": false,
-          "text": "Low-level wind ~23 kt at 2,500–5,000 ft overnight over a surface inversion — some low-level shear on climb/descent, Sat 1–6 AM CST"
-        },
-        {
-          "marker": "🟢",
-          "mine": false,
-          "text": "No icing concern — freezing level ~13,000 ft, temps well above +3°C at ops altitudes"
+          "text": "South wind 14G22–16G24KT from noon CST; 850 mb jet up to about 55 kt by 6–7 PM CST → LLWS/mechanical turbulence (🔍 from HRRR). +TSRA with 35 kt gusts after 1 AM CST, outside this window"
         }
       ],
-      "call": "OK early evening at OKC itself, but the route north is already fogging up — after ~9 PM plan on below-mins at both ends."
+      "call": "No-go this morning: fog below mins, and +3°C fog at KPWA. Marginal improvement after noon CST at best."
     },
     {
       "id": "kansas_city",
       "name": "Kansas City",
-      "where": "KMKC night / KOJC day",
-      "valid": "Fri Jan 1 6:25 PM → Sat Jan 2 6:25 AM CST",
-      "obs": "KMKC BKN029 060/04 10SM +12/+8 · KMCI OVC028 9SM +11/+8 · fog at St. Joseph · frz lvl ~11,500–12,000 ft",
+      "where": "KMKC night · KOJC day",
+      "valid": "Sat 6:25 AM → Sat 6:25 PM CST",
+      "obs": "KMKC 10SM clear +8/+6; MCI 10SM FEW035 BKN250; IXD, LXT, GPH VFR; Lawrence 7SM +6/+5; Ottawa +3/+3 (vis missing)",
       "concerns": [
         {
           "marker": "🟢",
           "mine": false,
-          "text": "VFR at KMKC/KMCI now — ceilings ~2,800–2,900 ft, good vis — this evening"
-        },
-        {
-          "marker": "🟡",
-          "mine": false,
-          "text": "TAF 4 SM BR at KMKC from 1 AM and KMCI from 2 AM CST — below 5 SM night mins"
+          "text": "KC metro VFR: 10SM, OVC035–040 forecast, becoming BKN035 from about 9–10 AM CST (KMKC/KMCI/KIXD TAFs). Temps +8 to +10°C at altitude"
         },
         {
           "marker": "🟡",
           "mine": true,
-          "text": "I expect worse than the TAF — fog already at St. Joseph, Lawrence/Topeka spreads 2–3°C, HRRR low cloud 100% all night — ceilings could drop below 1,500 ft and vis under 3 SM after ~11 PM CST, first west of KC (Lawrence–Topeka along the ICT route)"
+          "text": "Fog edge to the SW: Ottawa +3/+3 with the spread closed, and the G-AIRMET Sierra IFR area only about 18 nm away. Anything from KC toward Emporia/Wichita likely runs into fog and low ceilings until about 10 AM CST, with +3°C-rule risk near Ottawa early"
         },
         {
-          "marker": "🔴",
+          "marker": "🟡",
           "mine": false,
-          "text": "Route from Wichita runs through widespread below-mins ceilings in the Flint Hills/central KS (G-AIRMET Sierra IFR) tonight"
+          "text": "Gusty SE wind: 14G20–22KT from 9–10 AM CST, then 15G28KT by about 5–6 PM CST (KIXD 16G32 after 8 PM). Expect a bumpy ride under the low-level jet this evening"
         },
         {
           "marker": "🟢",
           "mine": false,
-          "text": "No icing concern — temps +8 to +10°C through 6,500 ft"
+          "text": "Rain and OVC010 hold off until after 4 AM CST tomorrow, outside this window"
         }
       ],
-      "call": "KC itself is workable early, but the route from ICT is below mins and KC likely goes marginal-to-below after midnight."
+      "call": "KC itself is good VFR all window. The risk is the trip getting there: fog/IFR between KICT and KC until mid-morning."
     },
     {
       "id": "western_central_kansas",
-      "name": "Western/Central Kansas",
-      "where": "KGBD / KHYS",
-      "valid": "Fri Jan 1 6:25 PM → Sat Jan 2 6:25 AM CST",
-      "obs": "KGBD clear 100/07 +8/+5 (spread ~1°C, falling) · KHYS clear +10/+4 · Russell OVC003 1¾ SM BR, Lyons/Ellsworth OVC003, Pratt 500 · frz lvl ~13,000 ft",
+      "name": "Great Bend / Hays",
+      "where": "KGBD · KHYS",
+      "valid": "Sat 6:25 AM → Sat 6:25 PM CST",
+      "obs": "KHYS ½SM FG OVC002 +4/+4 wind 12014; KRSL ½SM FG VV002; KPTT ¼SM FG OVC001; KGBD 4SM BR OVC003 +6/+5; KSLN 8SM OVC009",
       "concerns": [
         {
           "marker": "🔴",
           "mine": false,
-          "text": "Fog/low stratus already below mins east and north of Great Bend — Russell 300 ft / 1¾ SM BR, Lyons and Ellsworth 300 ft, Pratt 500 ft — now"
+          "text": "IFR/LIFR all day at Hays: ½SM FG OVC002 now, 2SM BR OVC002 from 9 AM, 5SM BR OVC005 at noon, 3SM BR OVC003 by 6 PM CST (KHYS TAF). Below mins the whole window"
         },
         {
           "marker": "🔴",
           "mine": false,
-          "text": "TAF fog — Great Bend FG SCT004 BKN007 and Russell OVC002 FG from 9 PM; Hays FG from 11 PM through 6 AM CST"
-        },
-        {
-          "marker": "🔴",
-          "mine": true,
-          "text": "Great Bend likely fogs in before 9 PM — spread 1°C falling, light wind, HRRR vis near 0 from 8 PM; fog from Lyons spreading NE toward Ellsworth/Salina"
+          "text": "Great Bend/Russell/Pratt fog and low ceilings: KGBD OVC003, KRSL ½SM VV002, KPTT ¼SM OVC001 now. KGBD only reaches BKN010 at 10 AM and BKN015 at noon CST, and KRSL stays 1SM OVC012 until 4 PM CST"
         },
         {
           "marker": "🟡",
           "mine": true,
-          "text": "Near-freezing fog watch — HRRR has surface ~+4°C and +4°C at ~2,500 ft at Great Bend by morning; a 1°C miss puts fog at +3°C (prohibited) — check actual temps before any early-morning launch"
+          "text": "+3°C rule watch: Hays fog at +4/+4°C, one degree from the limit. Any dip around sunrise (7:45 AM CST) puts it in 🔴 territory. Moist upslope SE flow keeps it saturated, so I agree with the pessimistic KHYS TAF"
         },
         {
-          "marker": "🟢",
+          "marker": "🟡",
           "mine": false,
-          "text": "Above the low layer it's warm (+12 to +15°C at 5,000–6,500 ft), freezing level ~13,000 ft"
+          "text": "Strong SE wind: Hays 14G20 → 20G30KT from noon CST, Russell 20G30KT by 4 PM CST, Great Bend 22G34KT after 7 PM CST. Low-level jet → LLWS likely late afternoon (🔍 from HRRR)"
         }
       ],
-      "call": "No-go most of the night — widespread fog and 200–300 ft ceilings; watch for temps dropping toward +3°C by dawn."
+      "call": "No-go west for this window: Hays stays below mins all day, and Great Bend is marginal at best after noon CST."
     }
   ]
 }
